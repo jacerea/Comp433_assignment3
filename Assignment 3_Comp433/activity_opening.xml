@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:background="#F5F5F5"
+    android:padding="32dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Image Tagger App"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:textColor="@android:color/black"
+        android:layout_marginBottom="48dp" />
+
+    <Button
+        android:id="@+id/photoTaggerButton"
+        android:layout_width="250dp"
+        android:layout_height="wrap_content"
+        android:text="Photo Tagger"
+        android:textSize="18sp"
+        android:textAllCaps="false"
+        android:padding="16dp"
+        android:layout_marginBottom="24dp"
+        android:onClick="openPhotoTagger"/>
+
+    <Button
+        android:id="@+id/sketchTaggerButton"
+        android:layout_width="250dp"
+        android:layout_height="wrap_content"
+        android:text="Sketch Tagger"
+        android:textSize="18sp"
+        android:textAllCaps="false"
+        android:padding="16dp"
+        android:onClick="openSketchTagger"/>
+
+</LinearLayout>
